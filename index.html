@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <style>
+        .signal-box {
+            width: 120px;
+            height: 250px;
+            background-color: rgb(255, 249, 249);
+            border-radius: 20px;
+            padding: 10px;
+            margin: 20px auto;
+        }
+h2{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: large;
+    color: maroon;
+}
+        .light {
+            width: 80px;
+            height: 70px;
+            background-color: gray;
+            border-radius: 50%;
+            margin: 10px auto;
+        }
+
+        button {
+            margin: 10px;
+            padding: 8px 18px;
+            font-size: 16px;
+            color: crimson ;
+            background-color: deepskyblue;
+        }
+    </style>
+</head>
+<body>
+
+    <h2 style="text-align:center;">TRAFFIC SIGNAL</h2>
+
+    <div class="signal-box">
+        <div id="red" class="light"></div>
+        <div id="yellow" class="light"></div>
+        <div id="green" class="light"></div>
+    </div>
+
+    <div style="text-align:center;">
+        <button onclick="turnRed()">Red</button>
+        <button onclick="turnYellow()">Yellow</button>
+        <button onclick="turnGreen()">Green</button>
+    </div>
+
+    <script>
+        function turnRed() {
+            document.getElementById('red').style.backgroundColor = "red";
+            document.getElementById('yellow').style.backgroundColor = "gray";
+            document.getElementById('green').style.backgroundColor = "gray";
+        }
+
+        function turnYellow() {
+            document.getElementById('red').style.backgroundColor = "gray";
+            document.getElementById('yellow').style.backgroundColor = "yellow";
+            document.getElementById('green').style.backgroundColor = "gray";
+        }
+
+        function turnGreen() {
+            document.getElementById('red').style.backgroundColor = "gray";
+            document.getElementById('yellow').style.backgroundColor = "gray";
+            document.getElementById('green').style.backgroundColor = "green";
+        }
+    </script>
+
+</body>
+</html>
